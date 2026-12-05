@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Simay 👋
 
-<!--
-**simaybi/simaybi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI & Computer Vision Engineer** based in Eskişehir, Türkiye.
 
-Here are some ideas to get you started:
+I've spent the last few years building AI systems that people actually use, from computer vision to generative AI. These days I'm most interested in **AI research and AI agents**: how they reason, use tools and get real work done.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔭 What I'm into right now
+
+- Reading and experimenting with new AI research
+- Building and exploring AI agents and agentic workflows
+- Generative AI and vision-language models
+
+## 🎥 Mihenk Dijital
+
+I run **Mihenk Dijital**, where I make AI content and teach people how to build AI applications and automations. I also run trainings and events.
+
+- YouTube: [@simaybi](https://youtube.com/@simaybi?si=pPe3ef4pinN2YSaw)
+- Website: [mihenkkariyer.com](https://mihenkkariyer.com)
